@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cozy-aquarium-v2';
+const CACHE_NAME = 'cozy-aquarium-v3';
 const ASSETS = [
   './',
   './index.html',
